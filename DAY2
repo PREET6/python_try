@@ -1,0 +1,23 @@
+--  TOPICS COVERED:
+
+1. HAVING
+2. INNER JOIN
+3. LEFT JOIN and RIGHT JOIN
+4. Multiple-table JOINs
+5. Subqueries
+6. CASE statements
+7. UNION and UNION ALL
+8. CTEs
+9. Window functions
+10. Views
+11. Stored procedures
+12. Triggers
+13. Indexes and query optimization
+14. Transactions and ACID properties
+
+
+-- NEED PRACTICE ON:
+
+1. CTE (COMMON TABLE EXPRESSION)
+2. STORE PROCEDURES
+3. TRIGGERS
